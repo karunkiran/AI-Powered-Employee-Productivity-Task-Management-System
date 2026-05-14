@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | AI Productivity Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-hero glass-panel">
+      <div class="brand-lockup">
+        <div class="brand-mark">AP</div>
+        <div>
+          <p class="eyebrow">Enterprise AI Workforce</p>
+          <h1>AI Powered Employee Productivity & Task Management</h1>
+        </div>
+      </div>
+      <p class="auth-copy">A modern command center for tasks, reminders, analytics, and team productivity across your organization.</p>
+      <div class="hero-metrics">
+        <article>
+          <strong>93%</strong>
+          <span>avg productivity score</span>
+        </article>
+        <article>
+          <strong>24/7</strong>
+          <span>smart reminders</span>
+        </article>
+        <article>
+          <strong>98%</strong>
+          <span>task visibility</span>
+        </article>
+      </div>
+    </section>
+    <section class="auth-card glass-panel">
+      <div class="auth-tabs">
+        <a class="active" href="login.html">Login</a>
+        <a href="register.html">Register</a>
+      </div>
+      <div class="auth-header">
+        <h2>Welcome back</h2>
+        <p>Sign in to continue to your dashboard.</p>
+      </div>
+      <form id="loginForm" class="auth-form" novalidate>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="name@company.com" required />
+          <small class="error"></small>
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" placeholder="••••••••" required minlength="6" />
+          <small class="error"></small>
+        </label>
+        <div class="form-meta">
+          <label class="checkbox">
+            <input type="checkbox" name="remember" />
+            <span>Remember me</span>
+          </label>
+          <a href="#" class="link-muted">Forgot password?</a>
+        </div>
+        <button class="btn btn-primary" type="submit">Login</button>
+        <p class="form-hint">Demo account: <strong>demo@company.com</strong> / <strong>Demo@123</strong></p>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="assets/js/auth.js"></script>
+</body>
+</html>
+

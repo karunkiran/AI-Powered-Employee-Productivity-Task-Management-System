@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | AI Productivity Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-hero glass-panel">
+      <div class="brand-lockup">
+        <div class="brand-mark">AP</div>
+        <div>
+          <p class="eyebrow">Enterprise AI Workforce</p>
+          <h1>Build a smarter workday for every employee.</h1>
+        </div>
+      </div>
+      <p class="auth-copy">Create secure accounts, assign work intelligently, and keep teams aligned with analytics-backed task management.</p>
+      <div class="hero-metrics">
+        <article>
+          <strong>AI</strong>
+          <span>task suggestions</span>
+        </article>
+        <article>
+          <strong>PDF</strong>
+          <span>report export</span>
+        </article>
+        <article>
+          <strong>Kanban</strong>
+          <span>drag and drop board</span>
+        </article>
+      </div>
+    </section>
+    <section class="auth-card glass-panel">
+      <div class="auth-tabs">
+        <a href="login.html">Login</a>
+        <a class="active" href="register.html">Register</a>
+      </div>
+      <div class="auth-header">
+        <h2>Create account</h2>
+        <p>Start organizing your team in minutes.</p>
+      </div>
+      <form id="registerForm" class="auth-form" novalidate>
+        <label>
+          <span>Full name</span>
+          <input type="text" name="name" placeholder="Alex Johnson" required minlength="3" />
+          <small class="error"></small>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="alex@company.com" required />
+          <small class="error"></small>
+        </label>
+        <label>
+          <span>Department</span>
+          <input type="text" name="department" placeholder="Engineering" required />
+          <small class="error"></small>
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" placeholder="Min 6 characters" required minlength="6" />
+          <small class="error"></small>
+        </label>
+        <button class="btn btn-primary" type="submit">Create account</button>
+        <p class="form-hint">Passwords are stored locally in this demo to simulate authentication.</p>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="assets/js/auth.js"></script>
+</body>
+</html>
+
